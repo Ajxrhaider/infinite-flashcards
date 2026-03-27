@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* That is the only line needed for v4. 
+   Vite + @tailwindcss/postcss will handle the rest. */
+
+:root {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
